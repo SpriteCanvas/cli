@@ -1,0 +1,44 @@
+{
+  "name": "@spritecanvas/cli",
+  "version": "0.1.1",
+  "type": "module",
+  "license": "MIT",
+  "author": "SpriteCanvas <support@spritecanvas.com>",
+  "description": "Zero-dependency CLI and local stdio MCP server for SpriteCanvas (Godot 4, Unity, Phaser 3, PixiJS 8).",
+  "homepage": "https://spritecanvas.com/mcp/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/SpriteCanvas/cli.git"
+  },
+  "bugs": {
+    "email": "support@spritecanvas.com"
+  },
+  "keywords": [
+    "spritecanvas",
+    "sprite-sheet",
+    "2d-animation",
+    "gamedev",
+    "godot",
+    "unity",
+    "phaser",
+    "pixijs",
+    "mcp",
+    "cli"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "bin": {
+    "spritecanvas": "src/bin.mjs"
+  },
+  "files": [
+    "src/**/*.mjs",
+    "templates/**",
+    "SKILL.md",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=22.0.0"
+  }
+}
